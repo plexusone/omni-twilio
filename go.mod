@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	github.com/gorilla/websocket v1.5.3
-	github.com/plexusone/omnichat v0.8.1
+	github.com/plexusone/omnichat v0.9.0
 	github.com/plexusone/omnillm-core v0.18.1
 	github.com/plexusone/omnimemory v0.2.1
 	github.com/plexusone/omnivoice-core v0.20.0
@@ -18,6 +18,6 @@ require (
 	github.com/grokify/sogo v0.16.0 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/stretchr/testify v1.11.1 // indirect
-	golang.org/x/exp v0.0.0-20261120130654-b6de8d37927a // indirect
+	golang.org/x/exp v0.0.0-20261128033645-f63ec7c7eed0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 )
